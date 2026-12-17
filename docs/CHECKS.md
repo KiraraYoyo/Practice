@@ -2,7 +2,7 @@
 
 ## Ручной расчёт
 
-[Контрольные CSV](data/control) содержат двух персонажей и три реплики.
+[Контрольные CSV](../data/control) содержат двух персонажей и три реплики.
 
 | Роль | Границы, с | Текст | Слов | Секунд |
 |---|---|---|---:|---:|
@@ -52,7 +52,7 @@ python3 python/compare.py
 
 ## Реализации и качество
 
-- Python хранит строки в словарях и списках. [Чтение](python/scene.py), [функции analyze, ranking и estimate](python/calc.py), [вывод](python/main.py) разделены. Замена действует в памяти до завершения процесса.
-- Java использует [Role и Actor с общим предком](java/src/main/java/studio/Scene.java), [MatchScorer и расчёты](java/src/main/java/studio/Calculations.java), [меню](java/src/main/java/studio/Main.java), [JDBC](java/src/main/java/studio/Store.java) и [схему](java/src/main/resources/schema.sql). Выбор записывается до обновления состояния меню.
-- Проверены граничные условия в [unittest](python/test_calc.py) и [JUnit](java/src/test/java/studio/StudioTest.java), целостность при сбое и [согласованность программ](python/compare.py). Вручную проверено, что данные CSV передаются параметрами SQL, а вывод в консоль и CSV использует одни расчёты. Команды python3 -m compileall -q python и git diff --check для изменений от первого коммита завершились без ошибок.
+- Python хранит строки в словарях и списках. [Чтение](../python/scene.py), [функции analyze, ranking и estimate](../python/calc.py), [вывод](../python/main.py) разделены. Замена действует в памяти до завершения процесса.
+- Java использует [Role и Actor с общим предком](../java/src/studio/Scene.java), [MatchScorer и расчёты](../java/src/studio/Calculations.java), [меню](../java/src/studio/Main.java), [JDBC](../java/src/studio/Store.java) и [схему](../java/schema.sql). Выбор записывается до обновления состояния меню.
+- Проверены граничные условия в [unittest](../python/test_calc.py) и [JUnit](../java/test/studio/StudioTest.java), целостность при сбое и [согласованность программ](../python/compare.py). Вручную проверено, что данные CSV передаются параметрами SQL, а вывод в консоль и CSV использует одни расчёты. Команды python3 -m compileall -q python и git diff --check для изменений от первого коммита завершились без ошибок.
 - При подготовке среды Maven потребовалась настройка доверия к сертификату сетевого прокси. В системной среде Java отсутствовал ct.sym. Сборка прошла с полным JDK 21. Настройки машины в проект не входят.

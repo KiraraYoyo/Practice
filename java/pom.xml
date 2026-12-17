@@ -19,6 +19,14 @@
     </dependency>
   </dependencies>
   <build>
+    <sourceDirectory>src</sourceDirectory>
+    <testSourceDirectory>test</testSourceDirectory>
+    <resources>
+      <resource>
+        <directory>.</directory>
+        <includes><include>schema.sql</include></includes>
+      </resource>
+    </resources>
     <finalName>studio</finalName>
     <plugins>
       <plugin>

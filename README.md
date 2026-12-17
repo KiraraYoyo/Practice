@@ -37,6 +37,6 @@ python3 python/compare.py
 
 ## Структура
 
-- [Правила и форматы](SPEC.md), [проверки](CHECKS.md), [материалы следующей стадии](PROGRESS.md).
+- [Правила и форматы](docs/SPEC.md), [проверки](docs/CHECKS.md), [материалы следующей стадии](docs/PROGRESS.md).
 - [Сцена на маяке](data/demo) и [ручной пример](data/control).
-- [Процедурная версия](python), [Java и SQL](java/src/main), [JUnit](java/src/test).
+- [Процедурная версия](python), [Java](java/src/studio), [схема SQLite](java/schema.sql), [JUnit](java/test/studio).
