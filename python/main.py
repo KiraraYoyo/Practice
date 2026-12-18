@@ -10,7 +10,7 @@ def report(folder, machine):
     roles, actors, lines, cast = load(folder)
     stats = analyze(roles, lines)
     amounts, free, total = estimate(stats, actors, cast)
-    writer = csv.writer(sys.stdout)
+    writer = csv.writer(sys.stdout, lineterminator="\n")
 
     def show(message, *values):
         if machine:
